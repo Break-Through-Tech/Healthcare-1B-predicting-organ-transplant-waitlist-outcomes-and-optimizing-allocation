@@ -1,1 +1,23 @@
+# ---------------------------------------------------------------------------
+# OPTN data use agreement
+# The team extract data/kidney_waitlist_analytic.csv.gz is kept in this private
+# repo on purpose and stays tracked. Everything ELSE that holds row-level
+# records must never be committed: uncompressed copies, other extracts, the raw
+# STAR files, saved predictions, excluded-row logs.
+# ---------------------------------------------------------------------------
+data/*.csv
+!data/column_manifest.csv
+data/extract_*/
+*.DAT
+KIDPAN_DATA.*
+*predictions*.csv
+excluded_rows_log.csv
 
+# Python / notebooks
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store

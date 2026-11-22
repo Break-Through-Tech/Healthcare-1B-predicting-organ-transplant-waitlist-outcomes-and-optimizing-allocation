@@ -1,1 +1,11 @@
-
+# Packages used by the notebooks. Tested together with the versions in the comments (Nov 2026).
+# Saved models (task2_models.joblib) load most reliably when everyone uses the same scikit-learn / xgboost versions.
+pandas>=2.2          # tested 2.3.3
+numpy>=1.26
+scikit-learn>=1.5    # tested 1.9.1
+xgboost>=2.0         # tested 3.4.1
+lifelines>=0.29      # tested 0.30.3
+scikit-survival>=0.23  # tested 0.28.0
+matplotlib>=3.8
+pyarrow>=14          # reads/writes the shared prep table (modeling_table.parquet); tested 26.0.1
+joblib>=1.3

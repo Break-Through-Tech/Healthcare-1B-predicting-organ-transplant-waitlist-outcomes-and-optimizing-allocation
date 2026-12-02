@@ -13,6 +13,13 @@ KIDPAN_DATA.*
 *predictions*.csv
 excluded_rows_log.csv
 
+# Shared notebook outputs (Drive folder Medimate_Outputs or a local replica).
+# Row-level tables, trained models and plots: never commit, even by accident.
+model-training-output/
+0[0-9]_*_output/
+*.parquet
+prep_config.json
+
 # Python / notebooks
 __pycache__/
 .ipynb_checkpoints/

@@ -10,11 +10,12 @@
 
 | Name             | GitHub Handle | Contribution                                                             |
 |------------------|---------------|--------------------------------------------------------------------------|
-| Taylor Nguyen    | @taylornguyen | Data exploration, visualization, overall project coordination            |
-| Jordan Ramirez   | @jramirez     | Data collection, exploratory data analysis (EDA), dataset documentation  |
-| Amina Hassan     | @aminahassan  | Data preprocessing, feature engineering, data validation                 |
-| Priya Mehta      | @pmehta       | Model selection, hyperparameter tuning, model training and optimization  |
-| Chris Park       | @chrispark    | Model evaluation, performance analysis, results interpretation           |
+| Val Gitau    | @vgitau-lab | Data missingness, dataset documentation, overall project coordination            |
+| Kai La   | @Kuail33     | Data exploration, exploratory data analysis (EDA), dataset documentation, overall project coordination  |
+| Sofija Bulatovic     | @sofija4  | Data preprocessing, feature engineering, data validation                 |
+| Johnny Aryeetey      | @p1ut6       | Model selection, hyperparameter tuning, model training and optimization  |
+| Hirav Shah       | N/A    | Model evaluation, performance analysis, results interpretation           |
+| Anthony Do       | @anthonysk0215    | Model evaluation, performance analysis, results interpretation           |
 
 ---
 

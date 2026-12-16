@@ -67,16 +67,19 @@ Methodology: EDA → Baseline Classification → SHAP → Survival Modeling → 
 
 ## 📊 **Data Exploration**
 
-**You might consider describing the following (as applicable):**
+Dataset: OPTN STAR Kidney Transplant Record, 2015 to 2025.
 
-* The dataset(s) used: origin, format, size, type of data
-* Data exploration and preprocessing approaches
-* Insights from your Exploratory Data Analysis (EDA)
-* Challenges and assumptions when working with the dataset(s)
-
-**Potential visualizations to include:**
-
-* Plots, charts, heatmaps, feature visualizations, sample dataset images
+* About 495,000 kidney waitlist registrations (n = 494,862, INIT_DATE 2015 onward), each ending in one of 7 outcomes.
+* Roughly 47% of registrations ended in a transplant (234,429), and about 1 in 7 (14%) ended in death or removal for being too sick.
+* About 21% of registrations were still waiting at the time of the data (treated as censored).
+Outcome	Registrations	Share
+Transplanted	234,429	47.4%
+Still waiting (censored)	103,300	20.9%
+Removed (administrative)	45,332	9.2%
+Transplanted elsewhere	37,243	7.5%
+Removed (too sick)	35,219	7.1%
+Died	34,524	7.0%
+Unknown	4,815	1.0%
 
 ---
 

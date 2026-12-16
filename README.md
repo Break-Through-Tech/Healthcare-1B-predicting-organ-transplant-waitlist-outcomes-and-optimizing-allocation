@@ -85,11 +85,32 @@ Unknown	4,815	1.0%
 
 ## 🧠 **Model Development**
 
-**You might consider describing the following (as applicable):**
+Baseline classification
 
-* Model(s) used (e.g., CNN with transfer learning, regression models)
-* Feature selection and Hyperparameter tuning strategies
-* Training setup (e.g., % of data for training/validation, evaluation metric, baseline performance)
+* Target: whether a patient dies or becomes too sick for transplant within their first year on the waitlist.
+* Models: logistic regression, Random Forest, and XGBoost.
+* Split: trained on listings before March 2021 and tested on later listings.
+* Metrics: PR-AUC, ROC AUC, Brier score, Brier skill score (BSS), and top-decile lift.
+
+Explainability
+
+* Used SHAP to identify which features drive each model's risk estimates, then explained them in plain language using made-up example patients.
+
+Survival modeling
+
+* Question: how long until a kidney waitlist registration ends in a transplant, given that death or becoming too sick can end the wait first?
+* Data: about 470K registrations. Trained on listings from before 2021 and tested on 2021 to 2025 listings, using only features known at listing time.
+* Models: Cox proportional hazards, cause-specific Cox (separate models for transplant and death), and a Fine-Gray model built from scratch.
+
+Calibration and thresholds
+
+* Evaluated how well predicted probabilities match observed outcomes and examined decision thresholds.
+
+Fairness audit
+
+* Ran the team's XGBoost model on 202,028 listings from 2021 to 2025.
+* Split results by age, sex, race/ethnicity, blood type, and OPTN region.
+* Scored each group with ROC AUC and 95% confidence intervals, then compared the best and worst groups to a 0.05 AUC gap target.
 
 
 ---

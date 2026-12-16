@@ -6,15 +6,14 @@
 
 ### 👥 **Team Members**
 
-| Name             | GitHub Handle | Contribution                                                                                          |
-|------------------|---------------|-------------------------------------------------------------------------------------------------------|
-| Val Gitau        | @vgitau-lab   | Data preprocessing, dataset documentation, overall project coordination                               |
-| Kai La           | @Kuail33      | Data exploration, exploratory data analysis (EDA), dataset documentation, overall project coordination |
-| Sofija Bulatovic | @sofija4      | Feature engineering, data validation                                                                  |
-| Johnny Aryeetey  | @p1ut6        | Model selection, hyperparameter tuning, model training and optimization                               |
-| Hirav Shah       | N/A           | Model evaluation, performance analysis, results interpretation                                        |
-| Anthony Do       | @anthonysk0215 | Model evaluation, performance analysis, results interpretation                                       |
-
+| Name             | GitHub Handle  | Contribution                                                                                                                  |
+|------------------|----------------|-------------------------------------------------------------------------------------------------------------------------------|
+| Val Gitau        | @vgitau-lab    | Data preprocessing, dataset documentation, overall project coordination                                                       |
+| Kai La           | @Kuail33       | Data understanding and preparation, EDA (outcome rates, missingness, outliers), data dictionary updates, overall project coordination |
+| Sofija Bulatovic | @sofija4       | Baseline classification (logistic regression, Random Forest, XGBoost), model comparison and evaluation                        |
+| Johnny Aryeetey  | @p1ut6         | Modeling and evaluation setup, categorical and numerical feature preprocessing (encoding, imputation, standardization)        |
+| Hirav Shah       | N/A            | Fairness audit across age, sex, race/ethnicity, blood type, and OPTN region                                                   |
+| Anthony Do       | @anthonysk0215 | Survival modeling (Cox, cause-specific Cox, Fine-Gray competing-risks models)                                                 |
 ---
 
 ## 🎯 **Project Highlights**
@@ -250,8 +249,6 @@ This project is licensed under the MIT License. *(Pending approval from our Chal
 
 - Organ Procurement and Transplantation Network (OPTN), data and statistics: https://optn.transplant.hrsa.gov/data/
 - OPTN/SRTR 2024 Annual Data Report: Kidney.
-- Lundberg, S. M., & Lee, S.-I. (2017). A Unified Approach to Interpreting Model Predictions (SHAP). *NeurIPS*.
-- Fine, J. P., & Gray, R. J. (1999). A Proportional Hazards Model for the Subdistribution of a Competing Risk. *Journal of the American Statistical Association*.
 
 ---
 

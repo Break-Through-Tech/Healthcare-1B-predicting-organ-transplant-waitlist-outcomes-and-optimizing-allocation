@@ -1,6 +1,5 @@
 # AI Studio Challenge Project Title
 
-> 💡 **Note for the team:** This is just a template. Update the above title with your AI Studio Challenge Project name. Remove all guidance notes and example text in this template and populate this README with your own content. You can work on this README throughout AI Studio, and get feedback from your AI Studio Coach and Challenge Advisor before finalizing it.  
 
 ---
 
@@ -10,9 +9,9 @@
 
 | Name             | GitHub Handle | Contribution                                                             |
 |------------------|---------------|--------------------------------------------------------------------------|
-| Val Gitau    | @vgitau-lab | Data missingness, dataset documentation, overall project coordination            |
+| Val Gitau    | @vgitau-lab | Data preprocessing, dataset documentation, overall project coordination            |
 | Kai La   | @Kuail33     | Data exploration, exploratory data analysis (EDA), dataset documentation, overall project coordination  |
-| Sofija Bulatovic     | @sofija4  | Data preprocessing, feature engineering, data validation                 |
+| Sofija Bulatovic     | @sofija4  | Feature engineering, data validation                 |
 | Johnny Aryeetey      | @p1ut6       | Model selection, hyperparameter tuning, model training and optimization  |
 | Hirav Shah       | N/A    | Model evaluation, performance analysis, results interpretation           |
 | Anthony Do       | @anthonysk0215    | Model evaluation, performance analysis, results interpretation           |
@@ -23,10 +22,11 @@
 
 **Example:**
 
-- Developed a machine learning model using `[model type/technique]` to address `[challenge project task]`.
-- Achieved `[key metric or result]`, demonstrating `[value or impact]` for `[host company]`.
-- Generated actionable insights to inform business decisions at `[host company or stakeholders]`.
-- Implemented `[specific methodology]` to address industry constraints or expectations.
+- Built baseline classification models (logistic regression, Random Forest, XGBoost) to predict which kidney waitlist patients will die or become too sick for a transplant within their first year.
+- Applied competing-risks survival modeling (Cox proportional hazards, cause-specific Cox, and a Fine-Gray model built from scratch) to estimate how long until a waitlist registration ends in a transplant, given that death or becoming too sick can end the wait first.
+- Showed that standard Kaplan-Meier estimates overstate 5-year transplant probability by 7 points (66% vs. 59%) and death by 18 points, and that competing-risks models cut the error in predicted 3-year transplant probability from 3.6 points to under 1 point.
+- Used SHAP to explain model predictions in plain language, and audited the XGBoost model for fairness across age, sex, race/ethnicity, blood type, and OPTN region against a 0.05 AUC gap target.
+- Surfaced insights for the MediMate Foundation, including a large geographic gap in access: listing center predicted transplant better than any patient feature.
 
 ---
 
@@ -46,9 +46,22 @@
 
 **Describe:**
 
-- How this project is connected to the Break Through Tech AI Program
-- Your AI Studio host company and the project objective and scope
-- The real-world significance of the problem and the potential impact of your work
+This project was completed as part of the Break Through Tech AI Program AI Studio, in partnership with the MediMate Foundation. Our Challenge Advisor was MediMate founder Deepti Bahel, and our Break Through Tech coach was Nagalakshmi Pulivarthi.
+
+Project question: At the moment someone joins the kidney transplant waitlist, can we predict whether they are likely to receive a transplant, or to fall into the high-risk group (dying or becoming too sick for transplant) first?
+
+Why it matters:
+
+* More than 94,000 people in the U.S. are waiting for a kidney transplant, and 87% of all people waiting for a transplant are waiting for a kidney.
+* More than 49,000 new patients joined the kidney waitlist in 2024.
+* Only 27,660 kidney transplants were performed in 2024, a record high.
+* 10.7% of adult candidates have waited 5+ years, and 28.9% were listed before starting dialysis.
+
+Sources: OPTN (12/2025), OPTN/SRTR 2024 Annual Data Report: Kidney.
+
+Better early estimates of waitlist outcomes, along with transparent and fair models, can help support more informed conversations with patients and highlight inequities in access.
+
+Methodology: EDA → Baseline Classification → SHAP → Survival Modeling → Calibration & Thresholds → Fairness Audit
 
 ---
 
@@ -117,6 +130,6 @@ Cite relevant papers, articles, or resources that supported your project.
 
 ---
 
-## 🙏 **Acknowledgements** (Optional but encouraged)
+## 🙏 **Acknowledgements** 
 
-Thank your Challenge Advisor, host company representatives, TA, and others who supported your project.
+A deep thanks to Deepti Bahel and Nagalakshmi Pulivarthi for supporting our project! 

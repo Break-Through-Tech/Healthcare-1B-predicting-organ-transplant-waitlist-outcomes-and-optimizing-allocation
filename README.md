@@ -8,13 +8,12 @@
 
 | Name             | GitHub Handle | Contribution                                                             |
 |------------------|---------------|--------------------------------------------------------------------------|
-| Kai La           | @Kai1708      | EDA: data discovery and pre/post-2021 policy-era analysis; connected the modeling notebooks into one pipeline |
+| Kai La           | @Kuail33      | EDA: data discovery and pre/post-2021 policy-era analysis; connected the modeling notebooks into one pipeline |
 | Valarie TODO     | @vgitau-lab   | EDA: missingness and outlier analysis, BMI cleaning rule                  |
 | Sofija Bulatovic | @sofija4      | Baseline classification (logistic regression, random forest, XGBoost), feature engineering, explainability (SHAP) |
 | Johnny Aryeetey  | @p1ut6        | Shared prep pipeline (encoding, scaling, labels), calibration and threshold selection |
 | Anthony Do       | @anthonysk0215 | Survival and competing-risks modeling, fairness audit                     |
-| TODO             | TODO          | TODO                                                                     |
-
+                                                
 ---
 
 ## 🎯 **Project Highlights**

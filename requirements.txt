@@ -9,3 +9,4 @@ scikit-survival>=0.23  # tested 0.28.0
 matplotlib>=3.8
 pyarrow>=14          # reads/writes the shared prep table (modeling_table.parquet); tested 26.0.1
 joblib>=1.3
+shap>=0.46           # explainability notebook (model-finalization); tested 0.54.1
